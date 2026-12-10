@@ -1,9 +1,9 @@
 class Lair < Formula
   desc "Desktop half of LAIR: bridges your local CLI coding agent to your phone"
   homepage "https://lair.mle.wtf"
-  url "https://github.com/mle-wtf/lair-releases/releases/download/v26.12.162/lair-macos-universal.tar.gz"
-  version "26.12.162"
-  sha256 "23cfb53d0b5a49056ac9248581379df8e791fdab8f13d2e0020887eee103203f"
+  url "https://github.com/mle-wtf/lair-releases/releases/download/v26.12.299/lair-macos-universal.tar.gz"
+  version "26.12.299"
+  sha256 "3e89a987d9c4c957f413695ad1a19f2991ac2f781d09fb96d40f6f01fa7c1ea2"
 
   # A universal binary, so one bottle-less formula serves both arches. The
   # tarball is prebuilt because the source repo is private and brew could not
